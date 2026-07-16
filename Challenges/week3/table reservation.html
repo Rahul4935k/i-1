@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          form {
+            width: 50%;
+            margin: auto;
+           
+            
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        button {
+            background-color: darkred;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            width: 800px;
+            height: 30px;
+            padding-left: 20px;
+        }
+
+       
+      
+    </style>
+</head>
+<body>
+     <h2 style="text-align: center;">Table Reservation</h2>
+
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" required>
+
+            <label>Number of Guests:</label>
+            <select>
+                <option>1</option>
+                <option>2</option>
+                <option>4</option>
+                <option>6</option>
+                <option>8+</option>
+            </select>
+
+            <label>Reservation Date:</label>
+            <input type="date" required>
+
+            <button>Submit</button>
+        </form>
+    
+</body>
+</html>

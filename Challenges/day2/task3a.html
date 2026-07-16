@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FurniCraft - Furniture Store</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#fff;
+color:#222;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+border-bottom:1px solid #ddd;
+background:#fff;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:55px;
+height:55px;
+border-radius:8px;
+object-fit:cover;
+}
+
+.logo h2{
+font-size:28px;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.icons{
+display:flex;
+gap:20px;
+font-size:20px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+padding:70px 8%;
+}
+
+.hero-content span{
+font-size:14px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin:20px 0;
+}
+
+.hero-content p{
+line-height:1.7;
+color:#555;
+}
+
+.hero-buttons{
+margin-top:25px;
+}
+
+.btn-dark{
+padding:14px 30px;
+border:none;
+background:#000;
+color:#fff;
+cursor:pointer;
+margin-right:10px;
+}
+
+.btn-light{
+padding:14px 30px;
+background:#fff;
+border:1px solid #000;
+cursor:pointer;
+}
+
+.hero-image img{
+width:100%;
+border-radius:10px;
+}
+
+/* CATEGORY */
+
+.categories{
+display:grid;
+grid-template-columns:repeat(6,1fr);
+gap:20px;
+padding:40px 8%;
+}
+
+.category-card{
+border:1px solid #ddd;
+padding:25px;
+text-align:center;
+transition:.3s;
+}
+
+.category-card:hover{
+transform:translateY(-5px);
+}
+
+.category-card i{
+font-size:35px;
+margin-bottom:15px;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+padding:80px 8%;
+align-items:center;
+}
+
+.about-image img{
+width:100%;
+border-radius:10px;
+}
+
+.about-content h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about-content p{
+line-height:1.8;
+margin-bottom:20px;
+}
+
+.feature{
+margin-bottom:15px;
+}
+
+.feature i{
+color:green;
+margin-right:8px;
+}
+
+.learn-btn{
+padding:12px 25px;
+background:#000;
+color:#fff;
+border:none;
+cursor:pointer;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:50px 8%;
+}
+
+.service-card{
+border:1px solid #ddd;
+padding:30px;
+text-align:center;
+}
+
+.service-card i{
+font-size:40px;
+margin-bottom:15px;
+}
+
+/* TESTIMONIAL */
+
+.testimonial{
+padding:70px 8%;
+text-align:center;
+background:#f7f7f7;
+}
+
+.testimonial img{
+width:100px;
+height:100px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.testimonial p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.testimonial h4{
+margin-top:15px;
+}
+
+/* BLOG */
+
+.blog{
+padding:80px 8%;
+}
+
+.blog h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.blog-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.blog-card{
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.blog-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.blog-content{
+padding:20px;
+}
+
+/* FAQ */
+
+.faq{
+padding:70px 8%;
+}
+
+.faq h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+details{
+border:1px solid #ddd;
+padding:15px;
+margin-top:10px;
+}
+
+summary{
+cursor:pointer;
+font-weight:bold;
+}
+
+/* CTA */
+
+.cta{
+padding:60px 8%;
+background:#111;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.cta input{
+padding:14px;
+width:300px;
+}
+
+.cta button{
+padding:14px 25px;
+background:white;
+border:none;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:#f4f4f4;
+padding:60px 8%;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+}
+
+.footer-grid ul{
+list-style:none;
+}
+
+.footer-grid li{
+margin:10px 0;
+}
+
+.social-icons i{
+font-size:20px;
+margin-right:10px;
+}
+
+.copyright{
+text-align:center;
+margin-top:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.hero,
+.about{
+grid-template-columns:1fr;
+}
+
+.categories{
+grid-template-columns:repeat(3,1fr);
+}
+
+.services{
+grid-template-columns:repeat(2,1fr);
+}
+
+.blog-container{
+grid-template-columns:1fr;
+}
+}
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.categories,
+.services,
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+.hero-content h1{
+font-size:40px;
+}
+
+.cta{
+text-align:center;
+justify-content:center;
+gap:20px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=200" alt="">
+<h2>FurniCraft</h2>
+</div>
+
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Shop</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Blog</a></li>
+<li><a href="#">Pages</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+<span>BEST QUALITY PRODUCTS</span>
+<h1>Discover Things That Make Life Better.</h1>
+<p>
+Premium furniture crafted with elegance,
+comfort and durability for modern homes.
+</p>
+
+<div class="hero-buttons">
+<button class="btn-dark">Shop Now</button>
+<button class="btn-light">Explore More</button>
+</div>
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200">
+</div>
+
+</section>
+
+<section class="categories">
+
+<div class="category-card">
+<i class=""></i>
+<h4>Furniture</h4>
+</div>
+
+<div class="category-card">
+<i class=""></i>
+<h4>Lighting</h4>
+</div>
+
+<div class="category-card">
+<i class=""></i>
+<h4>Decor</h4>
+</div>
+
+<div class="category-card">
+<i class=""></i>
+<h4>Kitchen</h4>
+</div>
+
+<div class="category-card">
+<i class=""></i>
+<h4>Accessories</h4>
+</div>
+
+<div class="category-card">
+<i class=""></i>
+<h4>More</h4>
+</div>
+
+</section>
+
+<section class="about">
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=1200">
+</div>
+
+<div class="about-content">
+<h2>About Us</h2>
+
+<p>
+We create beautiful and functional furniture
+that transforms your living spaces with
+comfort, quality and style.
+</p>
+
+<div class="feature"> Premium Quality Products</div>
+<div class="feature"> Customer Focused Service</div>
+<div class="feature"> Sustainable Materials</div>
+
+<br>
+
+<button class="learn-btn">Learn More</button>
+
+</div>
+
+</section>
+
+<section class="services">
+
+<div class="service-card">
+<i class=""></i>
+<h3>Free Shipping</h3>
+<p>Free shipping on orders over $50.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-shield"></i>
+<h3>Secure Payment</h3>
+<p>100% secure payment methods.</p>
+</div>
+
+<div class="service-card">
+<i class=""></i>
+<h3>24/7 Support</h3>
+<p>Friendly support anytime.</p>
+</div>
+
+<div class="service-card">
+<i class=""></i>
+<h3>Easy Returns</h3>
+<p>30 day return policy.</p>
+</div>
+
+</section>
+
+<section class="testimonial">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+<p>
+"Amazing quality and fast delivery. The customer service
+was excellent and the furniture exceeded my expectations."
+</p>
+
+<h4>Sarah Johnson</h4>
+
+</section>
+
+<section class="blog">
+
+<h2>Latest News & Articles</h2>
+
+<div class="blog-container">
+
+<div class="blog-card">
+<img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?w=700">
+<div class="blog-content">
+<h3>How To Choose The Right Furniture</h3>
+</div>
+</div>
+
+<div class="blog-card">
+<img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=700">
+<div class="blog-content">
+<h3>Top Home Decor Trends</h3>
+</div>
+</div>
+
+<div class="blog-card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700">
+<div class="blog-content">
+<h3>Sustainable Living Tips</h3>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<details open>
+<summary>What is your return policy?</summary>
+<p>We offer a 30-day return policy.</p>
+</details>
+
+<details>
+<summary>How long does shipping take?</summary>
+<p>3-7 business days.</p>
+</details>
+
+<details>
+<summary>Do you ship internationally?</summary>
+<p>Yes, worldwide shipping available.</p>
+</details>
+
+</section>
+
+<section class="cta">
+
+<div>
+<h2>Join Our Community</h2>
+<p>Get special offers and updates.</p>
+</div>
+
+<div>
+<input type="email" placeholder="Enter your email">
+<button>Subscribe</button>
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>About Us</h3>
+<p>Premium furniture for modern homes.</p>
+
+<div class="social-icons">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+</div>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<ul>
+<li>Home</li>
+<li>Shop</li>
+<li>About</li>
+<li>Blog</li>
+<li>Contact</li>
+</ul>
+</div>
+
+<div>
+<h3>Contact Info</h3>
+<p>123 Market Street, New York</p>
+<p>+1 555 123 4567</p>
+<p>info@furnicraft.com</p>
+</div>
+
+</div>
+
+<p class="copyright">
+© 2026 FurniCraft. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>

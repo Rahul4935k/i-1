@@ -1,0 +1,23 @@
+/* element selector */
+p{
+     color: brown;
+     font-size: 30px;  
+}
+h1{
+    color: blue;
+}
+
+/* universal selector */
+*{
+    background-color: aqua;
+}
+
+/* class selector */
+.ujj{
+    color: rgb(63, 42, 82);
+}
+
+/* id selector */
+#html{
+    color: tomato;
+}

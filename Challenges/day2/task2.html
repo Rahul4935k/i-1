@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+        }
+
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            border: 1px solid white;
+            background-color: blanchedalmond
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 50px;
+        }
+
+        .nav-links {
+
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: 1px solid black;
+            background: white;
+
+        }
+
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px 20px;
+            border: 1px solid #ccc;
+            background-color: gray;
+        }
+
+        .hero-text {
+            width: 45%;
+        }
+
+        .hero-text h1 {
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .btn-dark {
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            margin-right: 10px;
+        }
+
+        .btn-light {
+            padding: 10px 20px;
+            background: white;
+            border: 1px solid black;
+        }
+
+
+        .gallery {
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid white;
+            background-color: burlywood;
+        }
+
+        .gallery-container {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+
+        }
+
+        .gallery-item img {
+            width: 200px;
+            height: 200px;
+        }
+
+
+        .feature {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 30px;
+            border: 1px solid white;
+            background: grey;
+        }
+
+        .feature-image img {
+            width: 500px;
+            max-width: 100%;
+        }
+
+        .feature-text {
+            width: 45%;
+        }
+
+        .feature-text h2 {
+            margin-bottom: 15px;
+        }
+
+        .feature-text p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+
+
+        footer {
+            border: 1px solid white;
+            text-decoration: none;
+
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+            background-color: gray;
+            
+        }
+
+        .footer-box {
+            width: 30%;
+        }
+
+        .footer-box ul {
+            list-style: none;
+        }
+
+        .footer-box li {
+            margin-bottom: 8px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding: 15px;
+            border-top: 1px solid white;
+            background-color: burlywood;
+        }
+
+        @media (max-width: 768px) {
+
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .btn {
+                width: 150px;
+            }
+
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 15px;
+            }
+
+            .hero-text,
+            .hero-image {
+                width: 100%;
+            }
+
+            .hero-image img {
+                max-width: 100%;
+                margin-top: 20px;
+            }
+
+
+            .gallery-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .gallery-item img {
+                width: 90%;
+                max-width: 300px;
+                height: auto;
+            }
+
+
+            .feature {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .feature:nth-child(even) {
+                flex-direction: column;
+            }
+
+            .feature-text,
+            .feature-image {
+                width: 100%;
+            }
+
+            .feature-image img {
+                width: 100%;
+                max-width: 350px;
+                margin-top: 20px;
+            }
+
+
+
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 25px;
+            }
+
+            .footer-box {
+                width: 100%;
+            }
+
+
+            .btn-dark,
+            .btn-light {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <nav class="navbar">
+            <!-- <div class="logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5CcO9NOlEy-BcRo7CcSNMpx_vffffmCGM5g&s"
+                    alt="Logo"> -->
+                <h1>NIKE</h2>
+            </div>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Gallery</a>
+                <a href="#">Features</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <button class="btn">Sign Up</button>
+            
+        </nav>
+       
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to Our Website</h1>
+            <p>
+                We build simple, beautiful and useful digital
+                experiences for everyone.
+            </p>
+
+            <button class="btn-dark">Get Started</button>
+            <button class="btn-light">Learn More</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="data:image/png;base64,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"
+                alt="Hero Image">
+        </div>
+    </section>
+
+
+    <section class="gallery">
+        <h2>Our Gallery</h2>
+        <p>Some beautiful moments from our work.</p>
+
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSTy2sek11oJo_Db-1MfI6oEk6sXRVwY1oGw&s"
+                    alt="">
+                <p>Air Jordan</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/3/5324c8eNike-HQ3048-001_1.jpg?rnd=20200526195200&tr=w-1080"
+                    alt="">
+                <p>Nike Vomero</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFdeksWvCDcDLdJ9llIp3dj0AVlxu-Sp-JfA&s"
+                    alt="">
+                <p>Nike WinFlow</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_UDMiM00CpP-fLD638FPyonngyQ5sk7MlZA&s"
+                    alt="">
+                <p>Nike Air Max</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="feature">
+        <div class="feature-image">
+            <img src="https://i.pinimg.com/236x/ef/4b/7c/ef4b7c53c513ff38f45eeef00c21c590.jpg" alt="">
+        </div>
+
+        <div class="feature-text">
+            <h2>Amazing Feature</h2>
+            <p>
+                Nike shoes are designed with advanced cushioning technology that provides excellent comfort, support,
+                and shock absorption. Their lightweight design helps improve movement, while breathable materials keep
+                your feet cool during sports, workouts, and daily activities.
+            </p>
+            <button class="btn-light">Read More</button>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>
+                    Nike is a leading global sportswear and athletic footwear company. It is known for designing and
+                    manufacturing sports shoes, clothing, equipment, and accessories for athletes and everyday
+                    consumers.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Gallery</a></li>
+                    <li><a href="">Features</a></li>
+                    <li><a href="">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>info@nike.com</p>
+                <p>+91 881307XXXX</p>
+                <p>123 Street, Delhi, India</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p> 2026 NIKE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

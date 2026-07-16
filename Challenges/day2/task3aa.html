@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Brand Website</title>
+<style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+
+body{
+background:lightsteelblue;
+}
+
+
+header{
+height:75px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 8%;
+border-bottom:1px solid #ddd;
+background:lightgrey;
+}
+
+
+.logo{
+display:flex;
+gap:15px;
+align-items:center;
+font-size:30px;
+}
+
+
+.logo img{
+width:45px;
+}
+
+
+nav a{
+margin:15px;
+
+}
+
+
+
+.hero{
+display:flex;
+justify-content:space-between;
+padding:60px 10%;
+align-items:center;
+border-bottom: 2PX solid grey;
+}
+
+
+.hero-text{
+width:40%;
+}
+
+
+.hero h1{
+font-size:45px;
+margin:20px 0;
+}
+
+
+button{
+padding:12px 25px;
+background:#111;
+color:white;
+border-radius:5px;
+border:none;
+}
+
+
+.white{
+background:white;
+color:black;
+border:1px solid black;
+}
+
+
+.hero-img img{
+width:500px;
+}
+
+
+
+.title{
+text-align:center;
+margin:40px;
+}
+
+
+
+.categories{
+display:grid;
+grid-template-columns:repeat(6,1fr);
+gap:20px;
+padding:20px 10%;
+border-bottom: 2PX solid grey;
+
+}
+
+
+.categories div{
+background:white;
+border:1px solid #ddd;
+padding:35px;
+text-align:center;
+box-shadow:0 0 10px #ddd;
+}
+
+
+
+.about{
+display:flex;
+gap:50px;
+padding:80px ;
+align-items:center;
+border-bottom: 2PX solid grey;
+
+}
+.faq h2{
+    padding-bottom: 40px;
+}
+
+.about img{
+width:350px;
+}
+
+
+
+.features{
+line-height:50px;
+}
+
+
+
+.services{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:30px 10%;
+border-bottom: 2PX solid grey;
+
+}
+
+
+
+.services div{
+background:white;
+padding:30px;
+text-align:center;
+box-shadow:0 0 10px #ddd;
+}
+
+
+
+.testimonial{
+text-align:center;
+padding:40px;
+
+border-bottom: 2PX solid grey;
+
+}
+
+
+.testimonial img{
+border-radius:20px;
+padding-bottom: 50px;
+}
+
+
+
+.blogs{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+padding:20px 10%;
+border-bottom: 2PX solid grey;
+
+}
+
+
+
+.card{
+background:white;
+padding:15px;
+box-shadow:0 0 10px #ccc;
+}
+
+
+.card img{
+width:100%;
+}
+
+
+
+.faq{
+padding:50px ;
+border-bottom: 2PX solid grey;
+
+}
+
+
+.faq p{
+background:white;
+padding:18px;
+border:1px solid #ddd;
+display:flex;
+justify-content:space-between;
+}
+
+
+.faq div{
+padding:20px;
+background:#eee;
+}
+
+
+
+.cta{
+padding:40px ;
+background:#eee;
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+
+
+input{
+padding:12px;
+
+}
+
+
+
+footer{
+justify-content: space-between;
+display: flex;
+padding:50px 10%;
+background:#fff;
+}
+
+
+
+.last{
+text-align:center;
+padding:15px;
+border-top:1px solid #ddd;
+background-color: #eee;
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+
+
+<header>
+<div class="logo">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=200">
+<b>nike</b>
+</div>
+
+<nav>
+<a>Home</a>
+<a>Shop</a>
+<a>About</a>
+<a>Blog</a>
+<a>Pages</a>
+<a>Contact</a>
+</nav>
+
+</header>
+
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Discover Things<br>That Make Life<br>Better.</h1>
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+<button>Shop Now</button>
+<button class="white">Explore More</button>
+</div>
+
+<div class="hero-img">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X3g4iDskWzICV044pLsiA7X6KlnUdwAwJ2HNfxGR1w&s=10">
+</div>
+
+</section>
+
+
+
+
+<h2 class="title">Categories</h2>
+
+<section class="categories">
+
+<div>Furniture</div>
+<div>Lighting</div>
+<div>Decor</div>
+<div>Kitchen</div>
+<div>Accessories</div>
+<div>More</div>
+
+</section>
+
+
+
+
+<section class="about">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X3g4iDskWzICV044pLsiA7X6KlnUdwAwJ2HNfxGR1w&s=10
+">
+
+<div>
+<h2>About Us</h2>
+
+<p>
+We are passionate about creating products
+that are beautiful, functional and built to last.
+</p>
+
+<button>Learn More</button>
+</div>
+
+
+<div class="features">
+
+<p> Quality Products</p>
+<p> Customer Focused</p>
+<p> Sustainable</p>
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="services">
+
+<div>
+
+<h3>Free Shipping</h3>
+<p>Free shipping on all orders.</p>
+</div>
+
+<div>
+
+<h3>Secure Payment</h3>
+<p>100% secure payment.</p>
+</div>
+
+
+<div>
+
+<h3>24/7 Support</h3>
+<p>Friendly support anytime.</p>
+</div>
+
+
+<div>
+
+<h3>Easy Returns</h3>
+<p>30-day return policy.</p>
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="testimonial">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X3g4iDskWzICV044pLsiA7X6KlnUdwAwJ2HNfxGR1w&s=10
+">
+
+<p>
+" Amazing quality and fast delivery!
+The customer service was super helpful "
+</p>
+
+<h4>Sarah Johnson</h4>
+
+</section>
+
+
+
+
+
+<h2 class="title">Latest News & Articles</h2>
+
+
+<section class="blogs">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X3g4iDskWzICV044pLsiA7X6KlnUdwAwJ2HNfxGR1w&s=10">
+<h3>How to Choose the Right Furniture</h3>
+<p>May 12, 2024 | By Admin</p>
+</div>
+
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X3g4iDskWzICV044pLsiA7X6KlnUdwAwJ2HNfxGR1w&s=10
+">
+<h3>Top 10 Home Decor Trends</h3>
+<p>May 08,2024 | By Admin</p>
+</div>
+
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X3g4iDskWzICV044pLsiA7X6KlnUdwAwJ2HNfxGR1w&s=10
+">
+<h3>Sustainable Living Ideas</h3>
+<p>May 01,2024 | By Admin</p>
+</div>
+
+</section>
+
+
+
+
+
+<section class="faq">
+
+<h2>FAQ</h2>
+
+<p>What is your return policy? </p>
+
+<div>
+We offer a 30-day return policy on all items.
+</div>
+
+<p>How long does shipping take? </p>
+
+<p>Do you ship internationally? </p>
+
+<p>How can I track my order? </p>
+
+</section>
+
+
+
+
+
+<section class="cta">
+
+<h2> Join Our Community</h2>
+
+<p>Subscribe to get special offers and deals.</p>
+
+<input placeholder="Enter your email">
+
+<button>Subscribe</button>
+
+</section>
+
+
+
+
+
+<footer>
+
+<div>
+<h3>About Us</h3>
+<p>We provide best products with quality design.</p>
+</div>
+
+
+<div>
+<h3>Quick Links</h3>
+<p>Home<br>Shop<br>About<br>Blog</p>
+</div>
+
+
+<div>
+<h3>Contact Info</h3>
+<p>
+ <br>
+ 708255890<br>
+ info@brand.com
+</p>
+</div>
+
+</footer>
+
+
+<div class="last">
+© 2024 ADDIDAS. All Rights Reserved.
+</div>
+
+
+</body>
+</html>

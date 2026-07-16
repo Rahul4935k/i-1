@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>E-Shop Layout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background:whitesmoke;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            background: white;
+        }
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 40px;
+            align-items: center;
+            background: white;
+        }
+
+        .search {
+            width: 250px;
+            padding: 8px;
+        }
+
+        .nav-links a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .cart {
+            padding: 8px 15px;
+            background: black;
+            color: white;
+            border: none;
+        }
+
+
+        .hero {
+            height: 300px;
+            border: 1px solid gray;
+            margin: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h1 {
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            border: none;
+        }
+
+
+        .featured {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .product {
+            width: 40%;
+        }
+
+        .product img {
+            width: 75%;
+            height: 200px;
+            background: #ddd;
+            border-radius: 10px;
+        }
+
+        .product p {
+            margin-top: 10px;
+        }
+
+
+        .newsletter {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 20px;
+            border-top: 1px solid gray;
+            border-bottom: 1px solid gray;
+        }
+
+        .newsletter input {
+            padding: 10px;
+            width: 250px;
+        }
+
+        .newsletter button {
+            padding: 10px 20px;
+        }
+
+
+        .grid {
+            display: flex;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        .big-card {
+            width: 30%;
+        }
+
+        .big-card img {
+            width: 100%;
+            height: 400px;
+            background: #ddd;
+            border-radius: 10px;
+        }
+
+        .small-products {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            border-radius: 10px;
+        }
+
+
+
+        .small-img {
+            width: 100%;
+            height: 120px;
+            border: 2px solid silver;
+        }
+
+
+
+        .small-card h4 {
+            margin-top: 10px;
+        }
+
+
+
+
+
+
+
+        .small-card p {
+
+            margin-top: 5px;
+
+        }
+
+        .card {
+            width: 30%;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100px;
+            background: #ddd;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100px;
+            background: #ddd;
+        }
+
+
+        .about {
+            margin: 20px;
+            padding: 50px;
+            border: 1px solid gray;
+            text-align: center;
+        }
+
+
+        .footer {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 20px;
+            border-top: 1px solid gray;
+        }
+
+        .footer h4 {
+            margin-bottom: 10px;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer ul li {
+            margin: 5px 0;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: black;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+
+        <div class="navbar">
+            <div class="logo">ONE 8</div>
+
+            <input type="text" class="search" placeholder="Search">
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Shop</a>
+                <a href="#">Help</a>
+            </div>
+
+            <button class="cart">Your Cart</button>
+        </div>
+
+
+        <div class="hero">
+            <h1>"Never Done"</h1>
+            <button>Shop Now</button>
+        </div>
+
+
+        <div class="featured">
+            <h2>Featured Products</h2>
+
+            <div class="products">
+                <div class="product">
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW2eQZdrIoEWB63u2q7R02gjMdyBNSAs8Wj-4jKjoAxw&s=10">
+                    <p>Product Name</p>
+                    <p>$300</p>
+                </div>
+
+                <div class="product">
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJED8nbbJYuzbqmcL8q1JampsLKMTFT7FS2DlHygEh6g&s=10">
+                    <p>Product Name</p>
+                    <p>$300</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="newsletter">
+            <div>
+                <h2>The Tribune</h2>
+                <p>Subscribe for latest updates.</p>
+            </div>
+
+            <div>
+                <input type="email" placeholder="Enter Email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+
+
+        <div class="grid">
+
+            <div class="big-card">
+                <img
+                    src="https://one8.com/cdn/shop/files/V10018201_03_2f0eb140-a784-451d-9138-e7436aebf7a0.jpg?v=1781597963&width=769">
+                <p>Product Name</p>
+                <p>$300</p>
+            </div>
+
+            <div class="small-products">
+                <div class="small-card">
+                    <img src="https://one8.com/cdn/shop/files/V10021601_01_a6879665-c060-493c-88ea-a2a9a6d69328.jpg?v=1781598643&width=769"
+                        height="170px">
+                    <h4>PRODUCT NAME</h4>
+                    <p>$300</p>
+                </div>
+
+                <div class="small-card">
+
+                    <img src="https://one8.com/cdn/shop/files/V10012103_01_d30dd669-5c31-4887-82dc-9a85f9c76087.jpg?v=1781597511&width=769"
+                        height="170px">
+                    <h4>PRODUCT NAME</h4>
+                    <p>$300</p>
+                </div>
+                <div class="small-card">
+
+                    <img src="https://one8.com/cdn/shop/files/V10015001_01_a210cc84-76e1-4c4c-9f53-110a7b3c66f3.jpg?v=1781597663&width=769"
+                        height="170px">
+                    <h4>PRODUCT NAME</h4>
+                    <p>$300</p>
+
+                </div>
+                <div class="small-card">
+
+                    <img src="https://one8.com/cdn/shop/files/V10020503_01_4c44ce81-1128-4338-8247-4d2e0741e726.jpg?v=1781599634&width=769"
+                        height="170px">
+                    <h4>PRODUCT NAME</h4>
+                    <p>$300</p>
+                </div>
+
+
+
+
+                <div class="small-card">
+
+                    <img src="https://one8.com/cdn/shop/files/V10018603_01_b07130d4-2a69-43a3-8424-bda78ae1ad3f.jpg?v=1781598251&width=769"
+                        height="170px">
+
+                    <h4>PRODUCT NAME</h4>
+                    <p>$300</p>
+
+                </div>
+
+
+
+
+
+                <div class="small-card">
+
+                    <img src="https://one8.com/cdn/shop/files/V10021001_01_2e40223f-1392-4b77-a013-d2088bea546e.jpg?v=1781598460&width=769"
+                        height="170px">
+
+
+                    <h4>PRODUCT NAME</h4>
+                    <p>$300</p>
+
+                </div>
+
+
+            </div>
+
+
+            </section>
+        </div>
+    </div>
+
+
+    <div class="about">
+        <h2>About </h2>
+        <p>
+            One8 is the personal sports and lifestyle brand founded by Indian cricketer Virat Kohli, inspired by his
+            iconic jersey number '18'. The brand expanded into an independent, premium global footwear and sportswear
+            line, featuring specialized performance drops as well as the 'One8 Select' collection of premium genuine
+            leather shoes.
+        </p>
+    </div>
+
+
+    <div class="footer">
+
+        <div>
+            <h4>Company</h4>
+            <p>ONE 8</p>
+        </div>
+
+        <div>
+            <h4>Main Menu</h4>
+            <ul>
+                <a href="">
+                    <li>Home</li>
+                </a>
+                <a href="">
+                    <li>about</li>
+                </a>
+                <a href="">
+                    <li>Shop</li>
+                </a>
+
+            </ul>
+        </div>
+
+        <div>
+            <h4>Company</h4>
+            <ul>
+                <a href="">
+                    <li>Careers</li>
+                </a>
+                <a href="">
+                    <li>Press</li>
+                </a>
+
+            </ul>
+        </div>
+
+        <div>
+            <h4>Social</h4>
+            <ul>
+                <a href="">
+                    <li>Facebook</li>
+                </a>
+                <a href="">
+                    <li>Instagram</li>
+                </a>
+                <a href="">
+                    <li>Twitter</li>
+                </a>
+            </ul>
+        </div>
+
+    </div>
+
+    </div>
+
+</body>
+
+</html>

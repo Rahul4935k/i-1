@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border: 1px solid white;
+            background-color: white;
+            margin-left: 200px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 200px;
+        }
+
+        .bar {
+            display: flex;
+            gap: 15px;
+        }
+
+        .bar a {
+            text-decoration: none;
+            color: black;
+            font-size: large;
+            font-style: normal;
+            font-weight: 600;
+
+        }
+
+        .button {
+            padding: 10px 25px;
+            border: none;
+            background: rgb(218, 19, 19);
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: large;
+            border-radius: 5px;
+        }
+
+        .btn {
+            margin-right: 120px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            padding: 50px 150px;
+        }
+
+        .hero-content h1 {
+            font-size: 60px;
+            margin: 20px 0;
+            color: white;
+        }
+
+        .hero-content h3 {
+            font-size: 30px;
+            margin: 15px 0;
+            color: white;
+        }
+
+        .hero-buttons {
+            margin-top: 25px;
+        }
+
+        .button2 {
+            padding: 14px 30px;
+            background: green;
+            border: 1px solid #000;
+            cursor: pointer;
+            color: white;
+            font-weight: 600;
+
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .a {
+            padding-left: 100px;
+        }
+
+        .hero {
+            background-color: rgb(57, 57, 215);
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .category-card {
+            border: 1px solid black;
+            padding: 25px;
+            text-align: center;
+            text-decoration: none;
+            color: black;
+            box-shadow: 1px 1px 1px red;
+            border-radius: 10px;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .category-card a {
+            text-decoration: none;
+            color: black;
+
+        }
+
+        .category-card img {
+            height: 40px;
+            width: 40px;
+        }
+
+        .heading {
+            display: flex;
+            justify-content: center;
+            padding-bottom: 10px;
+            text-align: center;
+            padding-top: 20px;
+        }
+
+        .about {
+            width: 85%;
+            height: 230px;
+            margin: 60px auto;
+            border: 2px solid silver;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about h1 {
+            font-size: 45px;
+        }
+
+        .about p {
+            margin-top: 20px;
+            color: gray;
+            text-align: center;
+        }
+
+        footer {
+            background: rgb(183, 171, 171);
+            padding: 60px 8%;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .footer-grid ul {
+            list-style: none;
+        }
+
+        .footer-grid li {
+            margin: 10px 0;
+        }
+
+        .footer-grid a {
+            text-decoration: none;
+            color: black;
+        }
+
+
+        .copyright {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        @media (max-width:768px) {
+
+
+            .navbar {
+                flex-direction: column;
+                margin-left: 0;
+                padding: 15px;
+                text-align: center;
+            }
+
+            .logo img {
+                width: 150px;
+            }
+
+            .bar {
+                flex-direction: column;
+                gap: 12px;
+                margin: 20px 0;
+            }
+
+            .bar a {
+                font-size: 16px;
+            }
+
+            .btn {
+                margin-right: 0;
+            }
+
+            .button {
+                width: 180px;
+            }
+
+
+            .hero {
+                display: flex;
+                flex-direction: column;
+                padding: 30px 20px;
+                gap: 30px;
+                text-align: center;
+            }
+
+            .a {
+                padding-left: 0;
+            }
+
+            .hero-content h1 {
+                font-size: 38px;
+            }
+
+            .hero-content h3 {
+                font-size: 22px;
+            }
+
+            .hero-image img {
+                width: 100%;
+                max-width: 450px;
+            }
+
+            .button2 {
+                width: 100%;
+                max-width: 280px;
+            }
+
+
+            .categories {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+                padding: 20px;
+            }
+
+            .category-card {
+                padding: 18px;
+            }
+
+
+            .about {
+                width: 90%;
+                height: auto;
+                padding: 25px;
+            }
+
+            .about h1 {
+                font-size: 32px;
+            }
+
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7RdcCtwNEI-sm8jO-4g1MD_xiOU6kUv9xgZh0COuO_w&s=10"
+                    alt="">
+            </div>
+            <div class="bar">
+                <a href="">OUR MENU</a>
+                <a href="">DOMINO'S STORES</a>
+                <a href="">GIFT CARD</a>
+                <a href="">CORPORATE ENQUIRY</a>
+                <a href="">CONTACT</a>
+            </div>
+            <div class="btn">
+                <button class="button">
+                    OK, Got It
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <div class="a">
+            <div class="hero-content">
+
+                <h1>Domino's Online Ordering</h1>
+                <h3>Yummy pizza delivered fast & fresh
+
+                </h3>
+
+                <div class="hero-buttons">
+                    <button class="button2"> ORDER ONLINE NOW </button>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://curlytales.com/wp-content/uploads/2025/03/Dominos-10-min-delivery-image-1.jpg">
+        </div>
+
+    </section>
+    <section>
+        <div class="heading">
+            <h1>EXPLORE</h1>
+        </div>
+    </section>
+    <section class="categories">
+
+
+        <div class="category-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQot9aaHnCpD4QoNaE17a2DmchFiYiS6MCUOnkJr--ZSg&s=10"
+                alt="">
+            <a href="./table reservation.html">
+                <h4>Our Menu</h4>
+            </a>
+        </div>
+        <div class="category-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQot9aaHnCpD4QoNaE17a2DmchFiYiS6MCUOnkJr--ZSg&s=10"
+                alt="">
+            <a href="">
+                <h4>Near By Store</h4>
+            </a>
+        </div>
+        <div class="category-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQot9aaHnCpD4QoNaE17a2DmchFiYiS6MCUOnkJr--ZSg&s=10"
+                alt="">
+            <a href="./table reservation.html">
+                <h4>Birthday Party</h4>
+            </a>
+        </div>
+        <div class="category-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQot9aaHnCpD4QoNaE17a2DmchFiYiS6MCUOnkJr--ZSg&s=10"
+                alt="">
+            <a href="./table reservation.html">
+                <h4>Catering</h4>
+            </a>
+        </div>
+        <div class="category-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQot9aaHnCpD4QoNaE17a2DmchFiYiS6MCUOnkJr--ZSg&s=10"
+                alt="">
+            <a href="./table reservation.html">
+                <h4>Table Reservation</h4>
+            </a>
+        </div>
+        <div class="category-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQot9aaHnCpD4QoNaE17a2DmchFiYiS6MCUOnkJr--ZSg&s=10"
+                alt="">
+            <a href="./table reservation.html">
+                <h4>Near By Store</h4>
+            </a>
+        </div>
+    </section>
+
+    <section class="about">
+        <h1>About Domino's</h1>
+        <p>
+            Domino's is one of the world's leading pizza brands, known for serving delicious, hot, and freshly prepared
+            pizzas made with high-quality ingredients. With a wide variety of pizzas, sides, desserts, and beverages,
+            Domino's offers something for every taste. Our commitment to fast delivery, excellent customer service, and
+            consistent quality has made us a favorite choice for millions of pizza lovers. Whether you're celebrating a
+            special occasion, enjoying a family dinner, or simply craving a quick meal, Domino's is dedicated to
+            delivering happiness right to your doorstep—fresh, fast, and full of flavor.
+        </p>
+    </section>
+    </section>
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>About Us</h3>
+                <p>Domino's is the world's best pizza making brand.</p>
+
+
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li> <a href="">Home</a></li>
+                    <li><a href="">Shop</a></li>
+                    <li> <a href="">About</a></li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">Contact</a></li>
+
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contact Info</h3>
+                <p>123 Market Street, New York</p>
+                <p>+1 555 123 4567</p>
+                <p>info@domino's.com</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Domino's. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

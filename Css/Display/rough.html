@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidebar Example</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Menu Button */
+.menu-btn{
+    font-size:25px;
+    padding:10px 15px;
+    margin:20px;
+    border:none;
+    background:#007BFF;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.menu-btn:hover{
+    background:#0056b3;
+}
+
+/* Sidebar */
+.sidebar{
+    position:fixed;
+    top:0;
+    left:-250px;
+    width:250px;
+    height:100%;
+    background:#222;
+    transition:0.4s;
+    padding-top:20px;
+}
+
+/* Close Button */
+.close-btn{
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+    text-align:right;
+    padding:0 20px;
+}
+
+/* Links */
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+    font-size:18px;
+}
+
+.sidebar a:hover{
+    background:#444;
+}
+
+/* Main Content */
+.content{
+    padding:20px;
+}
+
+.content h1{
+    margin-bottom:10px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Menu Button -->
+<button class="menu-btn" onclick="openSidebar()">☰ Menu</button>
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+
+    <div class="close-btn" onclick="closeSidebar()">&times;</div>
+
+    <a href="#">🏠 Home</a>
+    <a href="#">👤 About</a>
+    <a href="#">🛠 Services</a>
+    <a href="#">🖼 Gallery</a>
+    <a href="#">📞 Contact</a>
+
+</div>
+
+<!-- Main Content -->
+<div class="content">
+    <h1>Welcome</h1>
+    <p>This is a simple sidebar made using HTML, Internal CSS, and JavaScript.</p>
+</div>
+
+<script>
+function openSidebar() {
+    document.getElementById("sidebar").style.left = "0";
+}
+
+function closeSidebar() {
+    document.getElementById("sidebar").style.left = "-250px";
+}
+</script>
+
+</body>
+</html>

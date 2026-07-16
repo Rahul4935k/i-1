@@ -1,0 +1,58 @@
+body {
+    background-color: antiquewhite;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+
+
+.nav a {
+
+    color: rgb(71, 3, 243);
+    text-decoration: none;
+
+    display: inline-block;
+    margin-left: 10px;
+
+}
+
+.box {
+    background-color: white;
+    border: 2px solid black;
+    margin: 20px;
+    padding: 20px;
+}
+
+.img {
+    display: block;
+    margin: auto;
+    width: 400px;
+    border: 3px solid blue;
+    padding: 5px;
+}
+
+table {
+    width: 70%;
+    border: 1px solid black;
+
+}
+
+
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid black;
+}
+
+input,
+textarea {
+    display: block;
+    padding: 8px;
+    border: 1px solid gray;
+}
